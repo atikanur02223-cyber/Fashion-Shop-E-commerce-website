@@ -1,0 +1,961 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>VELORA | Contact</title>
+
+    <!-- Bootstrap -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <!-- Bootstrap Icons -->
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    >
+
+    <!-- AOS -->
+    <link
+        href="https://unpkg.com/aos@2.3.1/dist/aos.css"
+        rel="stylesheet"
+    >
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <Style>
+        
+body{
+    background:#f7f6f2;
+}
+
+.letter-spacing{
+    letter-spacing:3px;
+}
+
+.contact-hero{
+    height:360px;
+
+    background:
+    linear-gradient(#0008,#0008),
+    url("https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1600&q=80");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.intro-text{
+    max-width:650px;
+}
+
+.contact-card{
+    border:1px solid #eee;
+    border-radius:4px;
+    box-shadow:0 10px 35px rgba(0,0,0,.06);
+}
+
+.dark-card{
+    background:#111;
+    color:white;
+}
+
+.contact-icon{
+    min-width:45px;
+    height:45px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    background:#222;
+    font-size:20px;
+}
+
+.social-btn{
+    width:40px;
+    height:40px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    background:#222;
+    color:white;
+
+    text-decoration:none;
+
+    transition:.3s;
+}
+
+.social-btn:hover{
+    background:white;
+    color:#111;
+}
+
+.form-control,
+.form-select{
+    border-radius:0;
+    padding:13px;
+}
+
+.form-control:focus,
+.form-select:focus{
+    box-shadow:none;
+    border-color:#111;
+}
+
+.feature-box{
+    padding:30px;
+}
+
+.feature-box i{
+    font-size:35px;
+}
+
+.footer-link{
+    color:#aaa;
+    text-decoration:none;
+}
+
+.footer-link:hover{
+    color:white;
+}
+
+footer .form-control{
+    border-radius:0;
+}
+
+
+/* MOBILE */
+
+@media(max-width:576px){
+
+    .contact-hero{
+        height:280px;
+    }
+
+    .contact-hero h1{
+        font-size:40px;
+    }
+
+}
+    </Style>
+
+</head>
+
+<body>
+
+
+<!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg bg-white fixed-top shadow-sm">
+        <div class="container">
+
+            <a class="navbar-brand fw-bold fs-3" href="#">
+                LUME<span>.</span>
+            </a>
+
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="nav">
+
+                <ul class="navbar-nav mx-auto gap-lg-4">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="womens.html">Womens</a></li>
+                    <li class="nav-item"><a class="nav-link" href="mens.html">Mens</a></li>
+                    <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#collection">Collection</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+
+                <div class="nav-icons">
+                    <i class="bi bi-search"></i>
+                    <i class="bi bi-person"></i>
+
+                    <button class="cart-btn">
+                        <i class="bi bi-bag"></i>
+                        <span id="cartCount">0</span>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </nav>
+
+
+
+
+<!-- ================= HERO ================= -->
+
+<section class="contact-hero">
+
+    <div
+        class="container text-center text-white"
+        data-aos="fade-up"
+    >
+
+        <p class="text-uppercase small letter-spacing mb-2">
+            We're Here To Help
+        </p>
+
+        <h1 class="display-3 fw-bold">
+            Contact Us
+        </h1>
+
+        <p class="lead">
+            Have a question? We'd love to hear from you.
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= CONTACT INTRO ================= -->
+
+<section class="py-5">
+
+    <div class="container py-4">
+
+        <div
+            class="text-center mb-5"
+            data-aos="fade-up"
+        >
+
+            <p class="text-uppercase small text-secondary letter-spacing">
+                Get In Touch
+            </p>
+
+            <h2 class="fw-bold">
+                Let's Start A Conversation
+            </h2>
+
+            <p class="text-secondary mx-auto intro-text">
+                Whether you have a question about our products,
+                your order, or anything else, our team is ready
+                to help.
+            </p>
+
+        </div>
+
+
+        <div class="row g-4">
+
+
+            <!-- CONTACT INFO -->
+
+            <div
+                class="col-lg-5"
+                data-aos="fade-right"
+            >
+
+                <div class="contact-card dark-card h-100 p-4 p-md-5">
+
+                    <h3 class="fw-bold mb-3">
+                        Get In Touch
+                    </h3>
+
+                    <p class="text-white-50 mb-5">
+                        Feel free to contact us through any of
+                        the following channels.
+                    </p>
+
+
+                    <!-- LOCATION -->
+
+                    <div class="d-flex gap-3 mb-4">
+
+                        <div class="contact-icon">
+                            <i class="bi bi-geo-alt"></i>
+                        </div>
+
+                        <div>
+
+                            <h6 class="fw-bold mb-1">
+                                Visit Us
+                            </h6>
+
+                            <p class="text-white-50 mb-0">
+                                123 Fashion Street,<br>
+                                Dhaka, Bangladesh
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- EMAIL -->
+
+                    <div class="d-flex gap-3 mb-4">
+
+                        <div class="contact-icon">
+                            <i class="bi bi-envelope"></i>
+                        </div>
+
+                        <div>
+
+                            <h6 class="fw-bold mb-1">
+                                Email
+                            </h6>
+
+                            <p class="text-white-50 mb-0">
+                                hello@velora.com<br>
+                                support@velora.com
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- PHONE -->
+
+                    <div class="d-flex gap-3 mb-4">
+
+                        <div class="contact-icon">
+                            <i class="bi bi-telephone"></i>
+                        </div>
+
+                        <div>
+
+                            <h6 class="fw-bold mb-1">
+                                Phone
+                            </h6>
+
+                            <p class="text-white-50 mb-0">
+                                +880 1234-567890
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- SOCIAL -->
+
+                    <div class="mt-5">
+
+                        <h6 class="fw-bold mb-3">
+                            Follow Us
+                        </h6>
+
+                        <div class="d-flex gap-2">
+
+                            <a href="#" class="social-btn">
+                                <i class="bi bi-facebook"></i>
+                            </a>
+
+                            <a href="#" class="social-btn">
+                                <i class="bi bi-instagram"></i>
+                            </a>
+
+                            <a href="#" class="social-btn">
+                                <i class="bi bi-twitter-x"></i>
+                            </a>
+
+                            <a href="#" class="social-btn">
+                                <i class="bi bi-pinterest"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- CONTACT FORM -->
+
+            <div
+                class="col-lg-7"
+                data-aos="fade-left"
+            >
+
+                <div class="contact-card bg-white p-4 p-md-5">
+
+                    <h3 class="fw-bold mb-2">
+                        Send Us A Message
+                    </h3>
+
+                    <p class="text-secondary mb-4">
+                        Fill out the form and we'll get back
+                        to you shortly.
+                    </p>
+
+
+                    <form id="contactForm">
+
+
+                        <div class="row">
+
+                            <div class="col-md-6 mb-3">
+
+                                <label class="form-label">
+                                    Your Name
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="name"
+                                    class="form-control"
+                                    placeholder="Enter your name"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <div class="col-md-6 mb-3">
+
+                                <label class="form-label">
+                                    Email Address
+                                </label>
+
+                                <input
+                                    type="email"
+                                    id="email"
+                                    class="form-control"
+                                    placeholder="Enter your email"
+                                    required
+                                >
+
+                            </div>
+
+                        </div>
+
+
+
+                        <div class="row">
+
+                            <div class="col-md-6 mb-3">
+
+                                <label class="form-label">
+                                    Phone Number
+                                </label>
+
+                                <input
+                                    type="tel"
+                                    class="form-control"
+                                    placeholder="+880..."
+                                >
+
+                            </div>
+
+
+                            <div class="col-md-6 mb-3">
+
+                                <label class="form-label">
+                                    Subject
+                                </label>
+
+                                <select class="form-select">
+
+                                    <option>
+                                        Select Subject
+                                    </option>
+
+                                    <option>
+                                        Order Support
+                                    </option>
+
+                                    <option>
+                                        Product Question
+                                    </option>
+
+                                    <option>
+                                        Return & Exchange
+                                    </option>
+
+                                    <option>
+                                        Other
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <div class="mb-3">
+
+                            <label class="form-label">
+                                Message
+                            </label>
+
+                            <textarea
+                                id="message"
+                                class="form-control"
+                                rows="6"
+                                placeholder="Write your message..."
+                                required
+                            ></textarea>
+
+                        </div>
+
+
+
+                        <button
+                            type="submit"
+                            class="btn btn-dark w-100 py-3"
+                        >
+
+                            Send Message
+                            <i class="bi bi-arrow-right ms-2"></i>
+
+                        </button>
+
+
+                        <!-- SUCCESS MESSAGE -->
+
+                        <div
+                            id="successMessage"
+                            class="alert alert-success mt-3 d-none"
+                        >
+                            <i class="bi bi-check-circle me-2"></i>
+                            Your message has been sent successfully!
+                        </div>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= FEATURES ================= -->
+
+<section class="py-5 bg-white">
+
+    <div class="container py-4">
+
+        <div class="row g-4 text-center">
+
+
+            <div
+                class="col-md-4"
+                data-aos="fade-up"
+            >
+
+                <div class="feature-box">
+
+                    <i class="bi bi-truck"></i>
+
+                    <h5 class="fw-bold mt-3">
+                        Fast Delivery
+                    </h5>
+
+                    <p class="text-secondary small">
+                        Quick and reliable delivery
+                        across Bangladesh.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div
+                class="col-md-4"
+                data-aos="fade-up"
+                data-aos-delay="100"
+            >
+
+                <div class="feature-box">
+
+                    <i class="bi bi-arrow-repeat"></i>
+
+                    <h5 class="fw-bold mt-3">
+                        Easy Returns
+                    </h5>
+
+                    <p class="text-secondary small">
+                        Simple and hassle-free
+                        return process.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div
+                class="col-md-4"
+                data-aos="fade-up"
+                data-aos-delay="200"
+            >
+
+                <div class="feature-box">
+
+                    <i class="bi bi-headset"></i>
+
+                    <h5 class="fw-bold mt-3">
+                        Customer Support
+                    </h5>
+
+                    <p class="text-secondary small">
+                        Our support team is always
+                        ready to help.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= FAQ ================= -->
+
+<section class="py-5">
+
+    <div class="container py-4">
+
+        <div
+            class="text-center mb-5"
+            data-aos="fade-up"
+        >
+
+            <p class="small text-secondary text-uppercase letter-spacing">
+                Need Help?
+            </p>
+
+            <h2 class="fw-bold">
+                Frequently Asked Questions
+            </h2>
+
+        </div>
+
+
+        <div
+            class="accordion mx-auto"
+            id="faq"
+            style="max-width:800px;"
+            data-aos="fade-up"
+        >
+
+
+            <div class="accordion-item mb-2">
+
+                <h2 class="accordion-header">
+
+                    <button
+                        class="accordion-button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#q1"
+                    >
+                        How long does delivery take?
+                    </button>
+
+                </h2>
+
+                <div
+                    id="q1"
+                    class="accordion-collapse collapse show"
+                    data-bs-parent="#faq"
+                >
+
+                    <div class="accordion-body text-secondary">
+                        Orders usually arrive within
+                        2–5 business days.
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="accordion-item mb-2">
+
+                <h2 class="accordion-header">
+
+                    <button
+                        class="accordion-button collapsed"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#q2"
+                    >
+                        Can I return my order?
+                    </button>
+
+                </h2>
+
+                <div
+                    id="q2"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#faq"
+                >
+
+                    <div class="accordion-body text-secondary">
+                        Yes, eligible products can be
+                        returned according to our return policy.
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="accordion-item">
+
+                <h2 class="accordion-header">
+
+                    <button
+                        class="accordion-button collapsed"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#q3"
+                    >
+                        How can I track my order?
+                    </button>
+
+                </h2>
+
+                <div
+                    id="q3"
+                    class="accordion-collapse collapse"
+                    data-bs-parent="#faq"
+                >
+
+                    <div class="accordion-body text-secondary">
+                        You will receive tracking information
+                        after your order has been shipped.
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="bg-dark text-white pt-5 pb-3">
+
+    <div class="container">
+
+        <div class="row g-4">
+
+
+            <div class="col-lg-4">
+
+                <h4 class="fw-bold letter-spacing">
+                    VELORA
+                </h4>
+
+                <p class="text-white-50 mt-3">
+                    Modern fashion for modern lifestyles.
+                    Discover premium styles made for you.
+                </p>
+
+            </div>
+
+
+            <div class="col-6 col-lg-2">
+
+                <h6>SHOP</h6>
+
+                <p>
+                    <a href="#" class="footer-link">
+                        Women
+                    </a>
+                </p>
+
+                <p>
+                    <a href="#" class="footer-link">
+                        Men
+                    </a>
+                </p>
+
+                <p>
+                    <a href="#" class="footer-link">
+                        New In
+                    </a>
+                </p>
+
+            </div>
+
+
+            <div class="col-6 col-lg-2">
+
+                <h6>HELP</h6>
+
+                <p>
+                    <a href="#" class="footer-link">
+                        Shipping
+                    </a>
+                </p>
+
+                <p>
+                    <a href="#" class="footer-link">
+                        Returns
+                    </a>
+                </p>
+
+                <p>
+                    <a href="#" class="footer-link">
+                        FAQ
+                    </a>
+                </p>
+
+            </div>
+
+
+            <div class="col-lg-4">
+
+                <h6>NEWSLETTER</h6>
+
+                <p class="text-white-50">
+                    Subscribe for new arrivals and offers.
+                </p>
+
+                <div class="input-group">
+
+                    <input
+                        type="email"
+                        class="form-control"
+                        placeholder="Your email"
+                    >
+
+                    <button class="btn btn-light">
+                        Join
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <hr class="border-secondary my-4">
+
+
+        <p class="text-secondary small mb-0">
+            © 2026 VELORA. All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+
+<!-- Bootstrap JS -->
+
+<script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+</script>
+
+
+<!-- AOS JS -->
+
+<script
+    src="https://unpkg.com/aos@2.3.1/dist/aos.js">
+</script>
+
+
+<!-- Custom JS -->
+
+<script>
+    /* ================= AOS ================= */
+
+AOS.init({
+    duration:800,
+    once:true,
+    offset:100
+});
+
+
+/* ================= CONTACT FORM ================= */
+
+const contactForm =
+    document.getElementById("contactForm");
+
+const successMessage =
+    document.getElementById("successMessage");
+
+
+contactForm.addEventListener("submit", function(event){
+
+    event.preventDefault();
+
+
+    const name =
+        document.getElementById("name").value.trim();
+
+    const email =
+        document.getElementById("email").value.trim();
+
+    const message =
+        document.getElementById("message").value.trim();
+
+
+    if(name === "" || email === "" || message === ""){
+
+        alert("Please fill in all required fields.");
+
+        return;
+
+    }
+
+
+    successMessage.classList.remove("d-none");
+
+
+    contactForm.reset();
+
+
+    setTimeout(function(){
+
+        successMessage.classList.add("d-none");
+
+    },5000);
+
+});
+
+
+</script>
+
+
+
+
+</body>
+</html>
